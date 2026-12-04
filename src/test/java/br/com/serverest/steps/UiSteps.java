@@ -19,7 +19,7 @@ public class UiSteps {
     @Dado("que acesso a página de login do ServeRest")
     public void acessarLogin() {
         ChromeOptions options = new ChromeOptions();
-        options.addArguments("--headless=new", "--no-sandbox", "--disable-dev-shm-usage");
+        options.addArguments("--headless=new", "--disable-dev-shm-usage");
         driver = new ChromeDriver(options);
         driver.get(System.getProperty("ui.baseUrl", "https://front.serverest.dev") + "/login");
     }
